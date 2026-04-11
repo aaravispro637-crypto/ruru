@@ -1,7 +1,7 @@
 import { useEffect } from "react";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { ScrollTrigger } from "gsap-trial/ScrollTrigger";
 import HoverLinks from "./HoverLinks";
-import { gsap } from "gsap";
+import { gsap } from "gsap-trial";
 import { ScrollSmoother } from "gsap-trial/ScrollSmoother";
 import "./styles/Navbar.css";
 
@@ -46,11 +46,11 @@ const Navbar = () => {
           Logo
         </a>
         <a
-          href="mailto:example@mail.com"
+          href="mailto:aaravispro637@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
         >
-          example@mail.com
+          aaravispro637@gmail.com
         </a>
         <ul>
           <li>

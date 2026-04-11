@@ -1,8 +1,8 @@
 import "./styles/Work.css";
 import WorkImage from "./WorkImage";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useGSAP } from "@gsap/react";
+import gsap from "gsap-trial";
+import { ScrollTrigger } from "gsap-trial/ScrollTrigger";
+import { useGSAP } from "gsap-trial";
 
 gsap.registerPlugin(useGSAP);
 
