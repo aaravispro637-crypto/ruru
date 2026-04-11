@@ -8,10 +8,5 @@
     "NPM_CONFIG_CACHE": "/tmp/.npm",
     "NPM_CONFIG_TMP": "/tmp",
     "CI": "true"
-  },
-  "functions": {
-    "src/pages/api/**/*.js": {
-      "runtime": "@vercel/node@2.0.0"
-    }
   }
 }
