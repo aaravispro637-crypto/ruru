@@ -1,12 +1,11 @@
 {
   "buildCommand": "npm run build",
-  "installCommand": "npm install --legacy-peer-deps --no-optional",
+  "installCommand": "npm install --legacy-peer-deps --no-optional --no-audit --no-fund",
   "framework": "vite",
-  "functions": {
-    "src/pages/api/**/*.js": {
-      "runtime": "@vercel/node"
-    }
-  },
   "regions": ["fra1"],
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "env": {
+    "NPM_CONFIG_CACHE": "/tmp/.npm",
+    "NPM_CONFIG_TMP": "/tmp"
+  }
 }
