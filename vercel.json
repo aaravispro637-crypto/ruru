@@ -1,11 +1,12 @@
 {
   "buildCommand": "npm run build",
-  "installCommand": "npm install --legacy-peer-deps --no-optional --no-audit --no-fund",
+  "installCommand": "npm install --legacy-peer-deps --no-optional --no-audit --no-fund --prefer-offline",
   "framework": "vite",
   "regions": ["fra1"],
   "outputDirectory": "dist",
   "env": {
     "NPM_CONFIG_CACHE": "/tmp/.npm",
-    "NPM_CONFIG_TMP": "/tmp"
+    "NPM_CONFIG_TMP": "/tmp",
+    "CI": "true"
   }
 }
