@@ -1,6 +1,6 @@
 {
   "buildCommand": "npm run build",
-  "installCommand": "npm install --legacy-peer-deps --no-optional --no-audit --no-fund --prefer-offline",
+  "installCommand": "rm -rf node_modules package-lock.json && npm install --legacy-peer-deps --no-optional --no-audit --no-fund --prefer-offline",
   "framework": "vite",
   "regions": ["fra1"],
   "outputDirectory": "dist",
@@ -8,5 +8,10 @@
     "NPM_CONFIG_CACHE": "/tmp/.npm",
     "NPM_CONFIG_TMP": "/tmp",
     "CI": "true"
+  },
+  "functions": {
+    "src/pages/api/**/*.js": {
+      "runtime": "@vercel/node"
+    }
   }
 }
