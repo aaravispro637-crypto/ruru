@@ -1,10 +1,7 @@
 import "./styles/Work.css";
 import WorkImage from "./WorkImage";
-import gsap from "gsap";
+import gsap, { useGSAP } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { useGSAP } from "gsap";
-
-gsap.registerPlugin(useGSAP);
 
 const Work = () => {
   useGSAP(() => {
